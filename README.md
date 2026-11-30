@@ -1,63 +1,48 @@
-<h2 align="left">Hello World !, I'm Arthur, a strange 18-year-old teenager lost in this crazy world</h2>
+# DevotionCode
 
-###
+**Game Developer & Software Engineer**
 
-<p align="left">💾 Currently working on on an ai assistant<br>📚 Studying in High School<br>👨‍💻Started coding 8 years ago</p>
+I build games, software and developer tools with a focus on performance, scalability and user experience. My work spans gameplay systems, web applications and AI-powered automation.
 
-###
+[Contact](mailto:contact@devotioncode.com)
 
-<h2 align="left">💻 Tech Stack:</h2>
+---
 
-###
+### What I do
 
-<br clear="both">
+| Domain | Focus |
+| :--- | :--- |
+| Game development | Roblox experiences, gameplay systems, live operations and web games |
+| Software engineering | Desktop applications, web interfaces and backend services |
+| Developer tooling | Modular frameworks, production workflows and automation |
+| Applied AI | AI-assisted development and creative production tools |
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white&style=for-the-badge" height="40" alt="lua logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Apple-000000?logo=apple&logoColor=white&style=for-the-badge" height="40" alt="apple logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=black&style=for-the-badge" height="40" alt="grafana logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/IntelliJ IDEA-000000?logo=intellijidea&logoColor=white&style=for-the-badge" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white&style=for-the-badge" height="40" alt="prometheus logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="40" alt="vscode logo"  />
-</div>
+### Tech stack
 
-###
+**Languages**
 
-<h2 align="left">💾 Currently Learning:</h2>
+![Luau](https://img.shields.io/badge/Luau-18181B?style=flat-square&logo=lua&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white)
 
-###
+**Frameworks & tools**
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-</div>
+![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-18181B?style=flat-square&logo=robloxstudio&logoColor=white)
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=white)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-18181B?style=flat-square&logo=blender&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=white)
 
-###
+### Current focus
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=DevotionCode&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
+- Building and operating Roblox experiences.
+- Developing reusable tools for game production and content creation.
+- Expanding into browser games and Rust-based applications.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevotionCode/DevotionCode/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevotionCode/DevotionCode/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/DevotionCode/DevotionCode/output/github-snake.svg" />
-</picture>
+---
+
+Most of my commercial work is maintained in private repositories.
+
+**Business & collaborations:** [contact@devotioncode.com](mailto:contact@devotioncode.com)
